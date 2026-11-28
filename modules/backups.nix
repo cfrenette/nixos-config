@@ -62,6 +62,7 @@
               OnFailure = [ "restic-failed.service" ];
               StartLimitIntervalSec = "3h";
               StartLimitBurst = 6;
+              X-SwitchMethod = "keep-old";
             };
             Service = {
               Restart = "on-failure";
