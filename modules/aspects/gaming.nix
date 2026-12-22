@@ -1,4 +1,10 @@
+{ inputs, ... }:
 {
+  flake-file.inputs.openbnet = {
+    url = "github:cfrenette/openbnet/package-with-nix";
+    inputs.nixpkgs.follows = "nixpkgs";
+  };
+
   den.aspects.gaming = {
     nixos =
       { pkgs, ... }:
@@ -14,6 +20,7 @@
 
         environment.systemPackages = with pkgs; [
           r2modman
+          inputs.openbnet.packages.${pkgs.stdenv.hostPlatform.system}.openbnet-full
         ];
       };
   };

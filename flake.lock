@@ -528,6 +528,28 @@
         "type": "github"
       }
     },
+    "openbnet": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ],
+        "rust-overlay": "rust-overlay_2"
+      },
+      "locked": {
+        "lastModified": 1797910578,
+        "narHash": "sha256-RWLwX6AIEZ5G/7ukVg9pKbZBu+/abhL5LU0cf3b0nqA=",
+        "owner": "cfrenette",
+        "repo": "openbnet",
+        "rev": "c7dfc84321152de139f857d348ecc4ff7b06a93c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "cfrenette",
+        "ref": "package-with-nix",
+        "repo": "openbnet",
+        "type": "github"
+      }
+    },
     "pre-commit": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -564,6 +586,7 @@
         "nixos-wsl": "nixos-wsl",
         "nixpkgs": "nixpkgs_2",
         "nixvim": "nixvim",
+        "openbnet": "openbnet",
         "sops-nix": "sops-nix",
         "stylix": "stylix"
       }
@@ -581,6 +604,27 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "rev": "1fb104a12a8667045559b2575d6d448ae2fbd99b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "type": "github"
+      }
+    },
+    "rust-overlay_2": {
+      "inputs": {
+        "nixpkgs": [
+          "openbnet",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797752985,
+        "narHash": "sha256-7OztTGEjvu6ZBxzPvShvTuGO+hN85R8HHRMrDNWEkFQ=",
+        "owner": "oxalica",
+        "repo": "rust-overlay",
+        "rev": "61811966f23788444354669db4eaaa843e5a45fb",
         "type": "github"
       },
       "original": {
