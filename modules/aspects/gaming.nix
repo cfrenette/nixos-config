@@ -1,7 +1,7 @@
 { inputs, ... }:
 {
   flake-file.inputs.openbnet = {
-    url = "github:cfrenette/openbnet/package-with-nix";
+    url = "github:GloriousEggroll/openbnet";
     inputs.nixpkgs.follows = "nixpkgs";
   };
 

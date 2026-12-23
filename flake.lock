@@ -536,16 +536,15 @@
         "rust-overlay": "rust-overlay_2"
       },
       "locked": {
-        "lastModified": 1797983642,
-        "narHash": "sha256-Db+CC5S6TsEpKwG195A9CswaH7smhd7SMB6qErcrCDY=",
-        "owner": "cfrenette",
+        "lastModified": 1798058338,
+        "narHash": "sha256-mXp87zZ7iveAfX473yDvMcxeEgMxdpR4Alyjj3W+X0I=",
+        "owner": "GloriousEggroll",
         "repo": "openbnet",
-        "rev": "dab512ab2e67951711102af2420c0611e0f37fe6",
+        "rev": "22661cdd2769f200ad6c2d70c0e29143fddc81e6",
         "type": "github"
       },
       "original": {
-        "owner": "cfrenette",
-        "ref": "package-with-nix",
+        "owner": "GloriousEggroll",
         "repo": "openbnet",
         "type": "github"
       }

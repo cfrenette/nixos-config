@@ -38,7 +38,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     openbnet = {
-      url = "github:cfrenette/openbnet/package-with-nix";
+      url = "github:GloriousEggroll/openbnet";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     sops-nix = {
